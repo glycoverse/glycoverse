@@ -194,14 +194,18 @@ Load all core packages:
 ``` r
 
 library(glycoverse)
-#> ── Attaching core glycoverse packages ───────────────── glycoverse 0.3.1.9000 ──
-#> ✔ glyclean 0.14.1          ✔ glyparse 0.6.0      
-#> ✔ glydet   0.11.0          ✔ glyread  0.11.0     
-#> ✔ glydraw  0.4.0           ✔ glyrepr  0.12.0     
-#> ✔ glyexp   0.14.1          ✔ glystats 0.10.0.9000
-#> ✔ glymotif 0.14.1          ✔ glyvis   0.6.0      
+#> ── Attaching core glycoverse packages ───────────────── glycoverse 0.3.4.9000 ──
+#> ✔ glyclean 0.17.1     ✔ glyparse 1.0.1 
+#> ✔ glydet   0.14.0     ✔ glyread  0.12.5
+#> ✔ glydraw  0.10.0     ✔ glyrepr  1.2.1 
+#> ✔ glyexp   0.20.0     ✔ glystats 0.15.0
+#> ✔ glymotif 1.0.1      ✔ glyvis   0.9.0 
 #> ── Conflicts ───────────────────────────────────────── glycoverse_conflicts() ──
 #> ✖ glyclean::aggregate() masks stats::aggregate()
+#> ✖ glyexp::cbind()       masks base::cbind()
+#> ✖ glyexp::colnames<-()  masks base::colnames<-()
+#> ✖ glyexp::rbind()       masks base::rbind()
+#> ✖ glyexp::rownames<-()  masks base::rownames<-()
 #> ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
 ```
 

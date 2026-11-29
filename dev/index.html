@@ -46,7 +46,7 @@
   </div>
 </nav><div class="container template-home">
 <div class="row">
-  <main id="main" class="col-md-9"><div align="center">
+  <main id="main" class="col-md-9"><div data-align="center">
 <p><img src="reference/figures/logo.png" height="150" alt="glycoverse logo"></p>
 <div class="section level1">
 <div class="page-header">
@@ -271,14 +271,18 @@ Click to expand Docker instructions
 <p>Load all core packages:</p>
 <div class="sourceCode" id="cb9"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://glycoverse.github.io/glycoverse/">glycoverse</a></span><span class="op">)</span></span>
-<span><span class="co">#&gt; ── Attaching core glycoverse packages ───────────────── glycoverse 0.3.1.9000 ──</span></span>
-<span><span class="co">#&gt; ✔ glyclean 0.14.1          ✔ glyparse 0.6.0      </span></span>
-<span><span class="co">#&gt; ✔ glydet   0.11.0          ✔ glyread  0.11.0     </span></span>
-<span><span class="co">#&gt; ✔ glydraw  0.4.0           ✔ glyrepr  0.12.0     </span></span>
-<span><span class="co">#&gt; ✔ glyexp   0.14.1          ✔ glystats 0.10.0.9000</span></span>
-<span><span class="co">#&gt; ✔ glymotif 0.14.1          ✔ glyvis   0.6.0      </span></span>
+<span><span class="co">#&gt; ── Attaching core glycoverse packages ───────────────── glycoverse 0.3.4.9000 ──</span></span>
+<span><span class="co">#&gt; ✔ glyclean 0.17.1     ✔ glyparse 1.0.1 </span></span>
+<span><span class="co">#&gt; ✔ glydet   0.14.0     ✔ glyread  0.12.5</span></span>
+<span><span class="co">#&gt; ✔ glydraw  0.10.0     ✔ glyrepr  1.2.1 </span></span>
+<span><span class="co">#&gt; ✔ glyexp   0.20.0     ✔ glystats 0.15.0</span></span>
+<span><span class="co">#&gt; ✔ glymotif 1.0.1      ✔ glyvis   0.9.0 </span></span>
 <span><span class="co">#&gt; ── Conflicts ───────────────────────────────────────── glycoverse_conflicts() ──</span></span>
 <span><span class="co">#&gt; ✖ glyclean::aggregate() masks stats::aggregate()</span></span>
+<span><span class="co">#&gt; ✖ glyexp::cbind()       masks base::cbind()</span></span>
+<span><span class="co">#&gt; ✖ glyexp::colnames&lt;-()  masks base::colnames&lt;-()</span></span>
+<span><span class="co">#&gt; ✖ glyexp::rbind()       masks base::rbind()</span></span>
+<span><span class="co">#&gt; ✖ glyexp::rownames&lt;-()  masks base::rownames&lt;-()</span></span>
 <span><span class="co">#&gt; ℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors</span></span></code></pre></div>
 <p>Check your installation:</p>
 <div class="sourceCode" id="cb10"><pre class="downlit sourceCode r">
@@ -361,7 +365,6 @@ Click to expand Docker instructions
 <div class="dev-status">
 <h2 data-toc-skip>Dev status</h2>
 <ul class="list-unstyled">
-<li><a href="https://lifecycle.r-lib.org/articles/stages.html#experimental" class="external-link"><img src="https://img.shields.io/badge/lifecycle-experimental-orange.svg" alt="Lifecycle: experimental"></a></li>
 <li><a href="https://www.r-project.org" class="external-link"><img src="https://img.shields.io/badge/R_language-4.5-blue?logo=R" alt="R version"></a></li>
 <li><a href="https://github.com/glycoverse/glycoverse/releases" class="external-link"><img src="https://img.shields.io/github/v/release/glycoverse/glycoverse?color=blue" alt="GitHub release"></a></li>
 <li><a href="https://glycoverse.r-universe.dev/glycoverse" class="external-link"><img src="https://glycoverse.r-universe.dev/glycoverse/badges/version" alt="R-universe version"></a></li>
