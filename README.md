@@ -1,7 +1,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-<div align="center">
+<div data-align="center">
 
 <img src="man/figures/logo.png" height="150" alt="glycoverse logo" />
 
@@ -14,14 +14,13 @@ biological insights.
 
 <!-- badges: start -->
 
-[![Lifecycle:
-experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 [![R
 version](https://img.shields.io/badge/R_language-4.5-blue?logo=R)](https://www.r-project.org)
 [![GitHub
 release](https://img.shields.io/github/v/release/glycoverse/glycoverse?color=blue)](https://github.com/glycoverse/glycoverse/releases)
 [![R-universe
 version](https://glycoverse.r-universe.dev/glycoverse/badges/version)](https://glycoverse.r-universe.dev/glycoverse)
+\[![Docker image version](https://github.com/glycoverse/glycoverse)\]
 [![Paper
 DOI](https://img.shields.io/badge/DOI-10.1038%2Fs41467--026--79409--5-blue)](https://doi.org/10.1038/s41467-026-79409-5)
 [![Codecov test
@@ -71,109 +70,182 @@ dea_res <- exp |>
 ### Packages
 
 <table width="725">
+
 <tr>
+
 <td colspan="5">
-<h4>🔬 Omics Data Analysis</h4>
-<p>Ecosystem units focusing on experimental data structures, automated
+
+<h4>
+
+🔬 Omics Data Analysis
+</h4>
+
+<p>
+
+Ecosystem units focusing on experimental data structures, automated
 cleaning, robust statistical calculation and interactive downstream
-plotting.</p>
+plotting.
+</p>
+
 </td>
+
 </tr>
+
 <tr>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glyexp"><img src="man/figures/logos/glyexp.png" width="96" height="110" alt="glyexp logo"></a><br>
 <a href="https://github.com/glycoverse/glyexp"><strong><code>glyexp</code></strong></a><br>
 <sub>Data management &<br>experiment objects</sub>
 </td>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glyread"><img src="man/figures/logos/glyread.png" width="96" height="110" alt="glyread logo"></a><br>
 <a href="https://github.com/glycoverse/glyread"><strong><code>glyread</code></strong></a><br>
 <sub>Mass spectrometry<br>result importer</sub>
 </td>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glyclean"><img src="man/figures/logos/glyclean.png" width="96" height="110" alt="glyclean logo"></a><br>
 <a href="https://github.com/glycoverse/glyclean"><strong><code>glyclean</code></strong></a><br>
 <sub>Rule-based preprocessing</sub>
 </td>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glystats"><img src="man/figures/logos/glystats.png" width="96" height="110" alt="glystats logo"></a><br>
 <a href="https://github.com/glycoverse/glystats"><strong><code>glystats</code></strong></a><br>
 <sub>Statistical analysis</sub>
 </td>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glyvis"><img src="man/figures/logos/glyvis.png" width="96" height="110" alt="glyvis logo"></a><br>
 <a href="https://github.com/glycoverse/glyvis"><strong><code>glyvis</code></strong></a><br>
 <sub>Data visualization</sub>
 </td>
+
 </tr>
+
 <tr>
+
 <td colspan="5">
-<h4>🧬 Glycan Structure Analysis</h4>
-<p>Packages for representing, parsing, matching, deriving and drawing
-glycan structures and traits.</p>
+
+<h4>
+
+🧬 Glycan Structure Analysis
+</h4>
+
+<p>
+
+Packages for representing, parsing, matching, deriving and drawing
+glycan structures and traits.
+</p>
+
 </td>
+
 </tr>
+
 <tr>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glyrepr"><img src="man/figures/logos/glyrepr.png" width="96" height="110" alt="glyrepr logo"></a><br>
 <a href="https://github.com/glycoverse/glyrepr"><strong><code>glyrepr</code></strong></a><br>
 <sub>Glycan structure<br>representation</sub>
 </td>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glyparse"><img src="man/figures/logos/glyparse.png" width="96" height="110" alt="glyparse logo"></a><br>
 <a href="https://github.com/glycoverse/glyparse"><strong><code>glyparse</code></strong></a><br>
 <sub>IUPAC, WURCS,<br>GlycoCT parser</sub>
 </td>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glymotif"><img src="man/figures/logos/glymotif.png" width="96" height="110" alt="glymotif logo"></a><br>
 <a href="https://github.com/glycoverse/glymotif"><strong><code>glymotif</code></strong></a><br>
 <sub>Motif matching<br>and analysis</sub>
 </td>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glydet"><img src="man/figures/logos/glydet.png" width="96" height="110" alt="glydet logo"></a><br>
 <a href="https://github.com/glycoverse/glydet"><strong><code>glydet</code></strong></a><br>
 <sub>Derived trait<br>calculation</sub>
 </td>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glydraw"><img src="man/figures/logos/glydraw.png" width="96" height="110" alt="glydraw logo"></a><br>
 <a href="https://github.com/glycoverse/glydraw"><strong><code>glydraw</code></strong></a><br>
 <sub>Glycan structure<br>visualization</sub>
 </td>
+
 </tr>
+
 <tr>
+
 <td colspan="5">
-<h4>🧰 Optional Workflow Extensions</h4>
-<p>Additional packages for reference data, annotation, pathway context,
-enrichment and full pipeline assembly.</p>
+
+<h4>
+
+🧰 Optional Workflow Extensions
+</h4>
+
+<p>
+
+Additional packages for reference data, annotation, pathway context,
+enrichment and full pipeline assembly.
+</p>
+
 </td>
+
 </tr>
+
 <tr>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glydb"><img src="man/figures/logos/glydb.png" width="96" height="110" alt="glydb logo"></a><br>
 <a href="https://github.com/glycoverse/glydb"><strong><code>glydb</code></strong></a><br>
 <sub>Curated glycan<br>database</sub>
 </td>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glyanno"><img src="man/figures/logos/glyanno.png" width="96" height="110" alt="glyanno logo"></a><br>
 <a href="https://github.com/glycoverse/glyanno"><strong><code>glyanno</code></strong></a><br>
 <sub>Composition and<br>structure annotation</sub>
 </td>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glyenzy"><img src="man/figures/logos/glyenzy.png" width="96" height="110" alt="glyenzy logo"></a><br>
 <a href="https://github.com/glycoverse/glyenzy"><strong><code>glyenzy</code></strong></a><br>
 <sub>Biosynthesis pathway<br>analysis</sub>
 </td>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glyfun"><img src="man/figures/logos/glyfun.png" width="96" height="110" alt="glyfun logo"></a><br>
 <a href="https://github.com/glycoverse/glyfun"><strong><code>glyfun</code></strong></a><br>
 <sub>Functional enrichment<br>analysis</sub>
 </td>
+
 <td align="center" valign="top" width="20%">
+
 <a href="https://github.com/glycoverse/glysmith"><img src="man/figures/logos/glysmith.png" width="96" height="110" alt="glysmith logo"></a><br>
 <a href="https://github.com/glycoverse/glysmith"><strong><code>glysmith</code></strong></a><br>
 <sub>Full analytical<br>pipeline</sub>
 </td>
+
 </tr>
+
 </table>
 
 ### glycoverse Meta-Package
@@ -181,11 +253,11 @@ enrichment and full pipeline assembly.</p>
 This repository contains the `glycoverse` meta-package, which provides
 convenient tools for managing the entire glycoverse ecosystem:
 
--   **One-command installation**: Install all core packages at once
--   **Package updates**: Update all glycoverse packages with a single
-    function
--   **Situation report**: Check the status of all installed glycoverse
-    packages
+- **One-command installation**: Install all core packages at once
+- **Package updates**: Update all glycoverse packages with a single
+  function
+- **Situation report**: Check the status of all installed glycoverse
+  packages
 
 ## Installation
 
@@ -224,7 +296,9 @@ pak::pkg_install("glyfun")
 ### Install from GitHub
 
 <details>
+
 <summary>
+
 Click to expand detailed GitHub installation instructions
 </summary>
 
@@ -292,7 +366,11 @@ For a step-by-step guide, search for “How to set up GitHub PAT for R.”
 ### Run with Docker
 
 <details>
-<summary>Click to expand Docker instructions</summary>
+
+<summary>
+
+Click to expand Docker instructions
+</summary>
 
 The published [Glycoverse
 image](https://hub.docker.com/r/fubin1999/glycoverse) includes R 4.6.2,
@@ -325,14 +403,18 @@ Load all core packages:
 
 ``` r
 library(glycoverse)
-#> ── Attaching core glycoverse packages ───────────────── glycoverse 0.3.1.9000 ──
-#> ✔ glyclean 0.14.1          ✔ glyparse 0.6.0      
-#> ✔ glydet   0.11.0          ✔ glyread  0.11.0     
-#> ✔ glydraw  0.4.0           ✔ glyrepr  0.12.0     
-#> ✔ glyexp   0.14.1          ✔ glystats 0.10.0.9000
-#> ✔ glymotif 0.14.1          ✔ glyvis   0.6.0      
+#> ── Attaching core glycoverse packages ───────────────── glycoverse 0.3.4.9000 ──
+#> ✔ glyclean 0.17.1     ✔ glyparse 1.0.1 
+#> ✔ glydet   0.14.0     ✔ glyread  0.12.5
+#> ✔ glydraw  0.10.0     ✔ glyrepr  1.2.1 
+#> ✔ glyexp   0.20.0     ✔ glystats 0.15.0
+#> ✔ glymotif 1.0.1      ✔ glyvis   0.9.0 
 #> ── Conflicts ───────────────────────────────────────── glycoverse_conflicts() ──
 #> ✖ glyclean::aggregate() masks stats::aggregate()
+#> ✖ glyexp::cbind()       masks base::cbind()
+#> ✖ glyexp::colnames<-()  masks base::colnames<-()
+#> ✖ glyexp::rbind()       masks base::rbind()
+#> ✖ glyexp::rownames<-()  masks base::rownames<-()
 #> ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
 ```
 
@@ -352,21 +434,21 @@ glycoverse_sitrep()
 **For systematic learning:**
 
 1.  Read the case studies:
-    -   [Glycoproteomics
-        Analysis](https://glycoverse.github.io/glycoverse-tutorial/tutorials/glycoproteomics.html)
-    -   [Glycomics
-        Analysis](https://glycoverse.github.io/glycoverse-tutorial/tutorials/glycomics.html)
+    - [Glycoproteomics
+      Analysis](https://glycoverse.github.io/glycoverse-tutorial/tutorials/glycoproteomics.html)
+    - [Glycomics
+      Analysis](https://glycoverse.github.io/glycoverse-tutorial/tutorials/glycomics.html)
 2.  Follow the recommended learning order:
-    -   Omics: [glyexp](https://github.com/glycoverse/glyexp) →
-        [glyread](https://github.com/glycoverse/glyread) →
-        [glyclean](https://github.com/glycoverse/glyclean) →
-        [glystats](https://github.com/glycoverse/glystats) →
-        [glyvis](https://github.com/glycoverse/glyvis)
-    -   Structures: [glyrepr](https://github.com/glycoverse/glyrepr) →
-        [glyparse](https://github.com/glycoverse/glyparse) →
-        [glymotif](https://github.com/glycoverse/glymotif) →
-        [glydet](https://github.com/glycoverse/glydet) →
-        [glydraw](https://github.com/glycoverse/glydraw)
+    - Omics: [glyexp](https://github.com/glycoverse/glyexp) →
+      [glyread](https://github.com/glycoverse/glyread) →
+      [glyclean](https://github.com/glycoverse/glyclean) →
+      [glystats](https://github.com/glycoverse/glystats) →
+      [glyvis](https://github.com/glycoverse/glyvis)
+    - Structures: [glyrepr](https://github.com/glycoverse/glyrepr) →
+      [glyparse](https://github.com/glycoverse/glyparse) →
+      [glymotif](https://github.com/glycoverse/glymotif) →
+      [glydet](https://github.com/glycoverse/glydet) →
+      [glydraw](https://github.com/glycoverse/glydraw)
 
 You might also find [glydb](https://github.com/glycoverse/glydb),
 [glyanno](https://github.com/glycoverse/glyanno),
@@ -386,7 +468,7 @@ glycoverse_deps(recursive = TRUE)
 
 ## Important Notes
 
--   glycoverse v0.2.5+ uses r-universe for releases. Update the
-    meta-package for better package management.
--   Updating the meta-package itself does not automatically update other
-    glycoverse packages. Use `glycoverse_update()` for that.
+- glycoverse v0.2.5+ uses r-universe for releases. Update the
+  meta-package for better package management.
+- Updating the meta-package itself does not automatically update other
+  glycoverse packages. Use `glycoverse_update()` for that.
