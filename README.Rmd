@@ -13,7 +13,9 @@ knitr::opts_chunk$set(
 )
 ```
 
+```{=html}
 <div align="center">
+```
 
 <img src="man/figures/logo.png" height="150" alt="glycoverse logo" />
 
@@ -36,7 +38,9 @@ A Tidyverse-style ecosystem for glycobiologists to turn raw MS data into biologi
 
 ![](man/figures/logo_banner.png){width=100%}
 
+```{=html}
 </div>
+```
 
 ## Overview
 
