@@ -1,5 +1,6 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
+
 <div align="center">
 
 <img src="man/figures/logo.png" height="150" alt="glycoverse logo" />
@@ -20,7 +21,7 @@ release](https://img.shields.io/github/v/release/glycoverse/glycoverse?color=blu
 [![R-universe
 version](https://glycoverse.r-universe.dev/glycoverse/badges/version)](https://glycoverse.r-universe.dev/glycoverse)
 [![Docker image
-version](https://img.shields.io/docker/v/fubin1999/glycoverse)](https://hub.docker.com/repository/docker/fubin1999/glycoverse/general)
+version](https://img.shields.io/docker/v/fubin1999/glycoverse?logo=docker)](https://hub.docker.com/repository/docker/fubin1999/glycoverse/general)
 [![Paper
 DOI](https://img.shields.io/badge/DOI-10.1038%2Fs41467--026--79409--5-blue)](https://doi.org/10.1038/s41467-026-79409-5)
 [![Codecov test
