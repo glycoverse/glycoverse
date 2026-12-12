@@ -2,7 +2,7 @@
 
 ## Minor improvements and fixes
 
-* The glycoverse meta-package now works with glyexp releases that provide only SummarizedExperiment-based containers.
+* The glycoverse meta-package now works with glyexp releases that provide only SummarizedExperiment-based containers. (#14)
 
 # glycoverse 0.3.4
 
