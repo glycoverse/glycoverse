@@ -44,26 +44,6 @@ dea_res <- exp |>
 
 ### Packages
 
-#### 🔬 Omics Data Analysis
-
-Ecosystem units focusing on experimental data structures, automated
-cleaning, robust statistical calculation and interactive downstream
-plotting.
-
-[TABLE]
-
-#### 🧬 Glycan Structure Analysis
-
-Packages for representing, parsing, matching, deriving and drawing
-glycan structures and traits.
-
-[TABLE]
-
-#### 🧰 Optional Workflow Extensions
-
-Additional packages for reference data, annotation, pathway context,
-enrichment and full pipeline assembly.
-
 [TABLE]
 
 ### glycoverse Meta-Package
@@ -96,12 +76,22 @@ This installs the meta-package and all core packages: `glyexp`,
 indicate network issues with r-universe rate limiting. Try switching
 network environments or installing from GitHub.
 
-### Install Individual Packages
+To install a single package and its dependencies:
 
 ``` r
 
 pak::repo_add(glycoverse = "https://glycoverse.r-universe.dev")
 pak::pkg_install("glymotif")  # Also installs dependencies: glyrepr, glyparse, glyexp
+```
+
+The optional packages `glydb`, `glyanno`, `glyenzy`, `glyfun`, and
+`glysmith` are installed separately. For example:
+
+``` r
+
+pak::pkg_install("glydb")
+pak::pkg_install("glyanno")
+pak::pkg_install("glyfun")
 ```
 
 ### Install from GitHub
@@ -169,17 +159,31 @@ to configure a Personal Access Token (PAT).
 
 For a step-by-step guide, search for “How to set up GitHub PAT for R.”
 
-### Install optional packages
+### Run with Docker
 
-`glydb`, `glyanno`, `glyenzy`, `glyfun`, and `glysmith` are installed
-separately:
+Click to expand Docker instructions
+
+The published [Glycoverse
+image](https://hub.docker.com/r/fubin1999/glycoverse) includes R 4.6.2,
+the meta-package, and the core packages. The image supports
+`linux/amd64` and `linux/arm64`. With Docker running, start an
+interactive R session:
+
+``` sh
+docker run --rm -it fubin1999/glycoverse:4.6.2
+```
+
+Then attach the core packages in R:
 
 ``` r
 
-pak::pkg_install("glydb")
-pak::pkg_install("glyanno")
-pak::pkg_install("glyfun")
+library(glycoverse)
 ```
+
+See the [Glycoverse Docker
+repository](https://github.com/glycoverse/glycoverse-docker) for running
+local scripts, mounting data directories, and pinning an image by
+digest.
 
 ## Getting Started
 
@@ -190,14 +194,18 @@ Load all core packages:
 ``` r
 
 library(glycoverse)
-#> ── Attaching core glycoverse packages ───────────────── glycoverse 0.3.1.9000 ──
-#> ✔ glyclean 0.14.1          ✔ glyparse 0.6.0      
-#> ✔ glydet   0.11.0          ✔ glyread  0.11.0     
-#> ✔ glydraw  0.4.0           ✔ glyrepr  0.12.0     
-#> ✔ glyexp   0.14.1          ✔ glystats 0.10.0.9000
-#> ✔ glymotif 0.14.1          ✔ glyvis   0.6.0      
+#> ── Attaching core glycoverse packages ───────────────── glycoverse 0.3.4.9000 ──
+#> ✔ glyclean 0.17.1     ✔ glyparse 1.0.1 
+#> ✔ glydet   0.14.0     ✔ glyread  0.12.5
+#> ✔ glydraw  0.10.0     ✔ glyrepr  1.2.1 
+#> ✔ glyexp   0.20.0     ✔ glystats 0.15.0
+#> ✔ glymotif 1.0.1      ✔ glyvis   0.9.0 
 #> ── Conflicts ───────────────────────────────────────── glycoverse_conflicts() ──
 #> ✖ glyclean::aggregate() masks stats::aggregate()
+#> ✖ glyexp::cbind()       masks base::cbind()
+#> ✖ glyexp::colnames<-()  masks base::colnames<-()
+#> ✖ glyexp::rbind()       masks base::rbind()
+#> ✖ glyexp::rownames<-()  masks base::rownames<-()
 #> ℹ Use the conflicted package (<http://conflicted.r-lib.org/>) to force all conflicts to become errors
 ```
 
