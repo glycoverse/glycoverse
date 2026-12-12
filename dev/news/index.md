@@ -2,10 +2,12 @@
 
 ## glycoverse (development version)
 
+## glycoverse 0.3.5
+
 ### Minor improvements and fixes
 
-- The glycoverse meta-package now works with glyexp releases that
-  provide only SummarizedExperiment-based containers. (#14)
+- The glycoverse meta-package now works with glyexp releases that use
+  only `SummarizedExperiment` and its subclasses. (#14)
 
 ## glycoverse 0.3.4
 
