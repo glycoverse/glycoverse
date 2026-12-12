@@ -98,7 +98,7 @@ plotting.
 
 <a href="https://github.com/glycoverse/glyexp"><img src="man/figures/logos/glyexp.png" width="96" height="110" alt="glyexp logo"></a><br>
 <a href="https://github.com/glycoverse/glyexp"><strong><code>glyexp</code></strong></a><br>
-<sub>Data management &<br>experiment objects</sub>
+<sub>GlycomicSE &<br>GlycoproteomicSE</sub>
 </td>
 
 <td align="center" valign="top" width="20%">

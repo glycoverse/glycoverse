@@ -83,7 +83,7 @@ dea_res <- exp |>
 <td align="center" valign="top" width="20%">
 <a href="https://github.com/glycoverse/glyexp"><img src="man/figures/logos/glyexp.png" width="96" height="110" alt="glyexp logo"></a><br>
 <a href="https://github.com/glycoverse/glyexp"><strong><code>glyexp</code></strong></a><br>
-<sub>Data management &amp;<br>experiment objects</sub>
+<sub>GlycomicSE &amp;<br>GlycoproteomicSE</sub>
 </td>
 <td align="center" valign="top" width="20%">
 <a href="https://github.com/glycoverse/glyread"><img src="man/figures/logos/glyread.png" width="96" height="110" alt="glyread logo"></a><br>

@@ -10,7 +10,7 @@ NULL
 ignore_unused_imports <- function() {
   glyclean::auto_clean
   glydet::derive_traits
-  glyexp::experiment
+  glyexp::GlycomicSE
   glymotif::have_motif
   glyparse::auto_parse
   glyread::read_pglyco3
