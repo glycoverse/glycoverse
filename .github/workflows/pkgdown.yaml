@@ -41,10 +41,32 @@ jobs:
         run: pkgdown::build_site_github_pages(new_process = FALSE, install = FALSE)
         shell: Rscript {0}
 
+      # pkgdown builds the release site at the root and development versions
+      # under dev/. Sync only the version that was built so removed help pages
+      # disappear without replacing the other version.
+      - name: Locate the generated pkgdown site
+        id: site
+        shell: bash
+        run: |
+          set -eu
+          if [[ -s docs/dev/reference/index.html ]]; then
+            folder=docs/dev
+            target=dev
+          else
+            folder=docs
+            target=.
+          fi
+          test -s "$folder/index.html"
+          test -s "$folder/reference/index.html"
+          echo "folder=$folder" >> "$GITHUB_OUTPUT"
+          echo "target=$target" >> "$GITHUB_OUTPUT"
+
       - name: Deploy to GitHub pages 🚀
         if: github.event_name != 'pull_request'
         uses: JamesIves/github-pages-deploy-action@v4.5.0
         with:
-          clean: false
           branch: gh-pages
-          folder: docs
+          folder: ${{ steps.site.outputs.folder }}
+          target-folder: ${{ steps.site.outputs.target }}
+          clean: true
+          clean-exclude: dev/
